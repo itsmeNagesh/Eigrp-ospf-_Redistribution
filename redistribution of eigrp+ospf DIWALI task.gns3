@@ -1,0 +1,2007 @@
+{
+    "auto_close": false,
+    "auto_open": false,
+    "auto_start": false,
+    "drawing_grid_size": 25,
+    "grid_size": 75,
+    "name": "redistribution of eigrp+ospf DIWALI task",
+    "project_id": "cb080a84-6eef-481c-8f1a-61d25888d96c",
+    "revision": 9,
+    "scene_height": 1000,
+    "scene_width": 2000,
+    "show_grid": false,
+    "show_interface_labels": true,
+    "show_layers": false,
+    "snap_to_grid": false,
+    "supplier": null,
+    "topology": {
+        "computes": [],
+        "drawings": [
+            {
+                "drawing_id": "ef7326c4-83ab-4329-9bc3-313af94f132b",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"833.9151574187141\" height=\"509.0\"><ellipse cx=\"416\" rx=\"417\" cy=\"254\" ry=\"255\" fill=\"#ff55ff\" fill-opacity=\"1.0\" stroke-width=\"2\" stroke=\"#000000\" /></svg>",
+                "x": -417,
+                "y": -459,
+                "z": 0
+            },
+            {
+                "drawing_id": "b2a87edc-db7d-429c-a2f9-e5b4e441b561",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"497\" height=\"177\"><rect width=\"497\" height=\"177\" fill=\"#00ff00\" fill-opacity=\"1.0\" stroke-width=\"2\" stroke=\"#000000\" /></svg>",
+                "x": -881,
+                "y": -423,
+                "z": 0
+            },
+            {
+                "drawing_id": "0cc7f2a0-4112-4906-a3b0-e66a0049cc51",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"497\" height=\"512\"><rect width=\"497\" height=\"512\" fill=\"#ffb331\" fill-opacity=\"1.0\" stroke-width=\"2\" stroke=\"#000000\" /></svg>",
+                "x": -204,
+                "y": 42,
+                "z": 0
+            },
+            {
+                "drawing_id": "007363fb-d666-4ce3-b66c-34adbbcd1930",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"497\" height=\"512\"><rect width=\"497\" height=\"512\" fill=\"#86aaff\" fill-opacity=\"1.0\" stroke-width=\"2\" stroke=\"#000000\" /></svg>",
+                "x": -884,
+                "y": -143,
+                "z": 0
+            },
+            {
+                "drawing_id": "d5edd679-74c5-4f75-bbc6-c3f14110410a",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"388\" height=\"295\"><rect width=\"388\" height=\"295\" fill=\"#ffff00\" fill-opacity=\"1.0\" stroke-width=\"2\" stroke=\"#000000\" /></svg>",
+                "x": -909,
+                "y": 192,
+                "z": 0
+            },
+            {
+                "drawing_id": "73b070d5-61ad-4eff-8532-35b6c41407ca",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"500\" height=\"225\"><rect width=\"500\" height=\"225\" fill=\"#a5ff95\" fill-opacity=\"1.0\" stroke-width=\"2\" stroke=\"#000000\" /></svg>",
+                "x": 286,
+                "y": 333,
+                "z": 0
+            },
+            {
+                "drawing_id": "fc882f93-e645-4fc8-b3c8-fdf84143d5db",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"78\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">EIGRP 100</text></svg>",
+                "x": -668,
+                "y": -395,
+                "z": 2
+            },
+            {
+                "drawing_id": "7f97c529-fb26-40f6-a343-7c7e2169b288",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"70\" height=\"40\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">OSPF 100\nAREA =0 </text></svg>",
+                "x": -60,
+                "y": -401,
+                "z": 2
+            },
+            {
+                "drawing_id": "8dc63685-5e8e-4ab3-bf62-d7e15a358ac9",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"86\" height=\"40\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">OSPF 100\nAREA =400 </text></svg>",
+                "x": -616,
+                "y": 16,
+                "z": 2
+            },
+            {
+                "drawing_id": "8f207ef1-02aa-4b36-ac63-54046a2b3ec9",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"82\" height=\"40\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">OSPF 100\nAREA =500</text></svg>",
+                "x": -847,
+                "y": 299,
+                "z": 2
+            },
+            {
+                "drawing_id": "2a92f9a1-2616-409e-a614-7cf02adf5787",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"86\" height=\"40\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">OSPF 100\nAREA =300 </text></svg>",
+                "x": -90,
+                "y": 383,
+                "z": 2
+            },
+            {
+                "drawing_id": "902221a2-8259-4c7d-b580-9363c7833aeb",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"78\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">EIGRP 200</text></svg>",
+                "x": 475,
+                "y": 386,
+                "z": 2
+            },
+            {
+                "drawing_id": "38fbbd1f-104d-4488-9a8a-12cab2287f6f",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"65\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">13.1.1.1 </text></svg>",
+                "x": 209,
+                "y": -423,
+                "z": 2
+            },
+            {
+                "drawing_id": "9be0457c-5c6d-4830-a1a6-c69b297016de",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"61\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">13.1.1.2</text></svg>",
+                "x": -343,
+                "y": -316,
+                "z": 2
+            },
+            {
+                "drawing_id": "f8c52a55-2fdd-40b7-901a-978c3c263fc3",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"61\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">23.1.1.2</text></svg>",
+                "x": -398,
+                "y": -180,
+                "z": 2
+            },
+            {
+                "drawing_id": "3fdd7c7e-75e9-4621-8fa0-ad3b472ad457",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"61\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">23.1.1.1</text></svg>",
+                "x": 188,
+                "y": -340,
+                "z": 2
+            },
+            {
+                "drawing_id": "a4a6537d-25b5-4732-9f20-d8c36afa6101",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"65\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">34.1.1.1 </text></svg>",
+                "x": 214,
+                "y": -288,
+                "z": 2
+            },
+            {
+                "drawing_id": "cda71eba-70e2-42b2-8ca1-0ff0e494b281",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"61\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">34.1.1.2</text></svg>",
+                "x": -168,
+                "y": -10,
+                "z": 2
+            },
+            {
+                "drawing_id": "61e37cbc-1858-4549-8a8c-d6e456ca9a99",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"65\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">45.1.1.1 </text></svg>",
+                "x": 289,
+                "y": -262,
+                "z": 2
+            },
+            {
+                "drawing_id": "219c01a8-d5d0-45fd-8a19-96416467651c",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"61\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">45.1.1.2</text></svg>",
+                "x": 199,
+                "y": -18,
+                "z": 2
+            },
+            {
+                "drawing_id": "15342562-235e-44d8-a2f1-53a676e33b9a",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"65\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">56.1.1.1 </text></svg>",
+                "x": -193,
+                "y": 75,
+                "z": 2
+            },
+            {
+                "drawing_id": "ec28376a-9101-44c8-a34d-606d7d01ec01",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"61\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">56.1.1.2</text></svg>",
+                "x": -58,
+                "y": 250,
+                "z": 2
+            },
+            {
+                "drawing_id": "142e4ad4-b560-4b99-9a94-b8e7a65ac29c",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"65\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">57.1.1.1 </text></svg>",
+                "x": 122,
+                "y": 69,
+                "z": 2
+            },
+            {
+                "drawing_id": "70adc6e2-6ce8-4a17-b016-5fd8baeda53e",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"61\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">58.1.1.1</text></svg>",
+                "x": 99,
+                "y": 297,
+                "z": 2
+            },
+            {
+                "drawing_id": "96161c99-2b4e-40c3-9658-084ae3b6b210",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"61\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">57.1.1.2</text></svg>",
+                "x": 107,
+                "y": 232,
+                "z": 2
+            },
+            {
+                "drawing_id": "19906b16-0959-4efc-8703-4c422943f8ad",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"61\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">58.1.1.2</text></svg>",
+                "x": 189,
+                "y": 420,
+                "z": 2
+            },
+            {
+                "drawing_id": "b4eaa9ae-9bcf-42ef-b779-fddf00bd39a0",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"61\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">59.1.1.1</text></svg>",
+                "x": 339,
+                "y": 418,
+                "z": 2
+            },
+            {
+                "drawing_id": "fd2889c9-96a7-4436-9acd-3238bf089b2c",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"61\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">59.1.1.2</text></svg>",
+                "x": 625,
+                "y": 413,
+                "z": 2
+            },
+            {
+                "drawing_id": "299f7f24-3c49-46f7-b3ce-4e2f9ad031c7",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"65\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">61.1.1.2 </text></svg>",
+                "x": -778,
+                "y": -367,
+                "z": 2
+            },
+            {
+                "drawing_id": "03f7078b-028e-4d85-87c1-696872954610",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"61\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">61.1.1.1</text></svg>",
+                "x": -477,
+                "y": -346,
+                "z": 2
+            },
+            {
+                "drawing_id": "8d4e77a7-504c-45e5-8726-1473e40546a5",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"65\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">60.1.1.1 </text></svg>",
+                "x": -511,
+                "y": -83,
+                "z": 2
+            },
+            {
+                "drawing_id": "93dbee5d-edde-4246-a0a8-c2b02ee9bb40",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"61\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">60.1.1.2</text></svg>",
+                "x": -483,
+                "y": 82,
+                "z": 2
+            },
+            {
+                "drawing_id": "18dd0ed1-6479-4786-a98e-46314fbbf1e8",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"65\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">62.1.1.1 </text></svg>",
+                "x": -540,
+                "y": 137,
+                "z": 2
+            },
+            {
+                "drawing_id": "bc42648f-9cd5-417b-89a2-db9ab3740697",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"61\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">62.1.1.2</text></svg>",
+                "x": -707,
+                "y": 125,
+                "z": 2
+            },
+            {
+                "drawing_id": "f3da4730-d8c8-4c00-880b-769502317147",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"65\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">63.1.1.1 </text></svg>",
+                "x": -780,
+                "y": 195,
+                "z": 2
+            },
+            {
+                "drawing_id": "66431fa8-d938-4dda-9dd0-7843133fdecb",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"61\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">63.1.1.2</text></svg>",
+                "x": -799,
+                "y": 420,
+                "z": 2
+            },
+            {
+                "drawing_id": "5c85c0e5-9c0e-4202-b863-884fbb3ff80f",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"88\" height=\"88\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">l1=10.1.1.1\nl2=10.1.2.1\nl3=10.1.3.1\nl4=10.1.4.1\nl5=10.1.5.1 </text></svg>",
+                "x": 349,
+                "y": -351,
+                "z": 2
+            },
+            {
+                "drawing_id": "ac143ecb-c4c3-4c0d-a376-78df5abb1a05",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"88\" height=\"88\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">l1=11.1.1.1\nl2=11.1.2.1\nl3=11.1.3.1\nl4=11.1.4.1\nl5=11.1.5.1 </text></svg>",
+                "x": 703,
+                "y": 464,
+                "z": 2
+            },
+            {
+                "drawing_id": "aac51bd5-1b24-4a49-a654-faa406b7702c",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"88\" height=\"88\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">l1=70.1.1.1\nl2=70.1.2.1\nl3=70.1.3.1\nl4=70.1.4.1\nl5=70.1.5.1 </text></svg>",
+                "x": -389,
+                "y": 121,
+                "z": 2
+            },
+            {
+                "drawing_id": "a559b94a-bac3-4164-bb36-23d08747d979",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"88\" height=\"88\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">l1=12.1.1.1\nl2=12.1.2.1\nl3=12.1.3.1\nl4=12.1.4.1\nl5=12.1.5.1 </text></svg>",
+                "x": -677,
+                "y": 448,
+                "z": 2
+            },
+            {
+                "drawing_id": "1db796a1-1402-4832-9a99-82675167a9ae",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"79\" height=\"88\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">l1=6.1.1.1\nl2=6.1.2.1\nl3=6.1.3.1\nl4=6.1.4.1\nl5=6.1.5.1 </text></svg>",
+                "x": -851,
+                "y": -304,
+                "z": 2
+            },
+            {
+                "drawing_id": "f216c289-b4cc-469c-aaf4-87d55420f58b",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"261\" height=\"96\"><text font-family=\"Segoe UI\" font-size=\"12.0\" font-weight=\"bold\" fill=\"#55007f\" fill-opacity=\"1.0\">interface FastEthernet0/1\n ip address 13.1.1.2 255.255.255.0\n ip ospf 100 area 0\n </text></svg>",
+                "x": -1299,
+                "y": -575,
+                "z": 2
+            },
+            {
+                "drawing_id": "a497034b-a837-45f5-a16b-1b98e7f75fc8",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"261\" height=\"96\"><text font-family=\"Segoe UI\" font-size=\"12.0\" font-weight=\"bold\" fill=\"#ff020f\" fill-opacity=\"1.0\">interface FastEthernet0/0\n ip address 61.1.1.1 255.255.255.0\n speed auto\n duplex auto </text></svg>",
+                "x": -1292,
+                "y": -486,
+                "z": 2
+            },
+            {
+                "drawing_id": "272633a1-5cdc-4a23-9ebc-9fd750911baa",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"241\" height=\"80\"><text font-family=\"Segoe UI\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#002a00\" fill-opacity=\"1.0\">router eigrp 100\n default-metric 100000 10 255 1 1500\n network 61.1.1.0 0.0.0.255\n redistribute ospf 100 route-map ospf </text></svg>",
+                "x": -962,
+                "y": -574,
+                "z": 2
+            },
+            {
+                "drawing_id": "8cefab05-1ca4-4bc4-a3c7-89631cc97edd",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"396\" height=\"52\"><text font-family=\"Segoe UI\" font-size=\"12.0\" font-weight=\"bold\" fill=\"#ff0000\" fill-opacity=\"1.0\">router ospf 100\n redistribute eigrp 100 subnets route-map eigrptag </text></svg>",
+                "x": -681,
+                "y": -561,
+                "z": 2
+            },
+            {
+                "drawing_id": "66898888-4f1f-466e-bc4b-e494b0e6b0be",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"234\" height=\"118\"><text font-family=\"Segoe UI\" font-size=\"12.0\" font-weight=\"bold\" fill=\"#ff0000\" fill-opacity=\"1.0\">route-map ospf permit 10\n set tag 110\n!         \nroute-map eigrptag permit 10\n set tag 170 </text></svg>",
+                "x": -1284,
+                "y": -371,
+                "z": 2
+            },
+            {
+                "drawing_id": "6b47a1e5-2589-4a43-aeb8-8b26a3f5f920",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"62\" height=\"40\"><text font-family=\"Segoe UI\" font-size=\"18.0\" font-weight=\"bold\" fill=\"#00ff00\" fill-opacity=\"1.0\">ABR </text></svg>",
+                "x": -492,
+                "y": -140,
+                "z": 2
+            },
+            {
+                "drawing_id": "11701843-d904-429a-8503-45163ee932a4",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"39\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">ABR </text></svg>",
+                "x": -352,
+                "y": -364,
+                "z": 2
+            },
+            {
+                "drawing_id": "949817ae-67d2-4696-b761-b437dfb8f54f",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"227\" height=\"96\"><text font-family=\"Segoe UI\" font-size=\"12.0\" font-weight=\"bold\" fill=\"#ff0000\" fill-opacity=\"1.0\">R10#sh run | sec ospf\n ip ospf 100 area 500\nrouter ospf 100\n area 500 virtual-link 23.1.1.2</text></svg>",
+                "x": -1248,
+                "y": 116,
+                "z": 2
+            },
+            {
+                "drawing_id": "413906b4-27d6-4bc1-82a7-ffcb1a6bd011",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"227\" height=\"118\"><text font-family=\"Segoe UI\" font-size=\"12.0\" font-weight=\"bold\" fill=\"#ff34f5\" fill-opacity=\"1.0\">R9#sh run | sec ospf\n ip ospf 100 area 400\n ip ospf 100 area 500\nrouter ospf 100\n area 400 virtual-link 23.1.1.2</text></svg>",
+                "x": -1234,
+                "y": -16,
+                "z": 2
+            },
+            {
+                "drawing_id": "7cc40d09-ced0-40d7-b240-4652577954d7",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"283\" height=\"140\"><text font-family=\"Segoe UI\" font-size=\"12.0\" font-weight=\"bold\" fill=\"#4010ff\" fill-opacity=\"1.0\">R3#sh run | sec ospf\n ip ospf 100 area 0\nrouter ospf 100\n area 400 virtual-link 62.1.1.2\n area 500 virtual-link 63.1.1.2\n network 60.1.1.0 0.0.0.255 area 400 </text></svg>",
+                "x": -1246,
+                "y": -159,
+                "z": 2
+            },
+            {
+                "drawing_id": "52518717-0fb2-443d-b616-5dee672f8d0b",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"62\" height=\"40\"><text font-family=\"Segoe UI\" font-size=\"18.0\" font-weight=\"bold\" fill=\"#00ff00\" fill-opacity=\"1.0\">ABR </text></svg>",
+                "x": -824,
+                "y": 124,
+                "z": 2
+            },
+            {
+                "drawing_id": "ab3fc360-c2e6-45d1-95df-b93e79ec524f",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"62\" height=\"40\"><text font-family=\"Segoe UI\" font-size=\"18.0\" font-weight=\"bold\" fill=\"#00ff00\" fill-opacity=\"1.0\">ABR </text></svg>",
+                "x": -805,
+                "y": 477,
+                "z": 2
+            },
+            {
+                "drawing_id": "c29de7fd-beca-4f69-8631-b77bf675a4df",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"420\" height=\"44\"><text font-family=\"Segoe UI\" font-size=\"20.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">REDISTRUTIN BY VIRTUAL-LINK </text></svg>",
+                "x": -1340,
+                "y": -203,
+                "z": 2
+            },
+            {
+                "drawing_id": "2b823e28-c962-4b7a-b010-9ad7fcee01d7",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"62\" height=\"40\"><text font-family=\"Segoe UI\" font-size=\"18.0\" font-weight=\"bold\" fill=\"#00ff00\" fill-opacity=\"1.0\">ABR </text></svg>",
+                "x": -227,
+                "y": 11,
+                "z": 2
+            },
+            {
+                "drawing_id": "49fa070b-f630-418e-80fe-ff563f50c8dc",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"62\" height=\"40\"><text font-family=\"Segoe UI\" font-size=\"18.0\" font-weight=\"bold\" fill=\"#00ff00\" fill-opacity=\"1.0\">ABR </text></svg>",
+                "x": 109,
+                "y": 32,
+                "z": 2
+            },
+            {
+                "drawing_id": "46200a88-1a80-4568-bc59-8b866a171f2f",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"62\" height=\"40\"><text font-family=\"Segoe UI\" font-size=\"18.0\" font-weight=\"bold\" fill=\"#00ff00\" fill-opacity=\"1.0\">ABR </text></svg>",
+                "x": 229,
+                "y": 375,
+                "z": 2
+            },
+            {
+                "drawing_id": "2e1c09f2-f863-44c0-809f-abc6e18ed9be",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"232\" height=\"118\"><text font-family=\"Segoe UI\" font-size=\"12.0\" font-weight=\"bold\" fill=\"#0000ff\" fill-opacity=\"1.0\">R4#sh run | sec ospf\n ip ospf 100 area 0\n ip ospf 100 area 300\nrouter ospf 100\n area 300 virtual-link 58.1.1.2 </text></svg>",
+                "x": 835,
+                "y": -429,
+                "z": 2
+            },
+            {
+                "drawing_id": "5cf89d27-84c8-49ff-a3e2-fe6080884d33",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"273\" height=\"138\"><text font-family=\"Segoe UI\" font-size=\"14.0\" font-weight=\"bold\" fill=\"#550000\" fill-opacity=\"1.0\">R5#sh run | sec ospf\n ip ospf 100 area 0\n ip ospf 100 area 300\nrouter ospf 100\n area 300 virtual-link 58.1.1.2 </text></svg>",
+                "x": 834,
+                "y": -323,
+                "z": 2
+            },
+            {
+                "drawing_id": "87f41b55-01d9-4046-ac50-8ce98136bdb2",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"559\" height=\"260\"><text font-family=\"Segoe UI\" font-size=\"16.0\" font-weight=\"bold\" fill=\"#ff6d2a\" fill-opacity=\"1.0\">\nR11#sh run | sec eigrp\nrouter eigrp 200\n default-metric 100000 10 255 1 1500\n network 59.1.1.0 0.0.0.255\n redistribute ospf 100 route-map ospf200\n redistribute eigrp 200 subnets route-map eigrp200tage\nroute-map eigrp200tage permit 10\n set tag 170 </text></svg>",
+                "x": 829,
+                "y": -213,
+                "z": 2
+            },
+            {
+                "drawing_id": "d8d7283a-f383-4506-8832-99ed35a303ff",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"506\" height=\"242\"><text font-family=\"Segoe UI\" font-size=\"14.0\" font-weight=\"bold\" fill=\"#aa236b\" fill-opacity=\"1.0\">R11#sh run | sec ospf \n ip ospf 100 area 300\n redistribute ospf 100 route-map ospf200\nrouter ospf 100\n area 300 virtual-link 57.1.1.1\n area 300 virtual-link 56.1.1.1\n redistribute eigrp 200 subnets route-map eigrp200tage\nroute-map ospf200 permit 10\n set tag 110 </text></svg>",
+                "x": 834,
+                "y": 42,
+                "z": 2
+            },
+            {
+                "drawing_id": "46bbdc32-d3b3-4a5f-aac0-4c3f8f58a7af",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"73\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">120.1.1.1 </text></svg>",
+                "x": 342,
+                "y": -453,
+                "z": 2
+            },
+            {
+                "drawing_id": "22a6a2f1-7cbb-4139-99a0-e7423b2b99e4",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"69\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">120.1.1.2</text></svg>",
+                "x": 526,
+                "y": -527,
+                "z": 2
+            },
+            {
+                "drawing_id": "f458df7c-60d6-4587-88f8-37770674949a",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"402\" height=\"86\"><text font-family=\"Segoe UI\" font-size=\"14.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">R1(config)#ip route 0.0.0.0 0.0.0.0 120.1.1.2\nR1(config)#router ospf 100 \ndefault-information originate metric-type 1 </text></svg>",
+                "x": 97,
+                "y": -601,
+                "z": 2
+            },
+            {
+                "drawing_id": "794fb5a9-a36c-4fc0-97c4-c6a16d88eb9e",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"236\" height=\"184\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">R1(config)#int f2/0\n #ip nat outside\nexit\n\n#interface range F0/0 - 1, F1/0 - 1\n#IP NAT INSIDE \n#EXIT\n# interface range Loopback1 - 5\nIP NAT INSIDE \nEXIT\n</text></svg>",
+                "x": 455,
+                "y": -341,
+                "z": 2
+            },
+            {
+                "drawing_id": "6b86464a-6cf6-4729-9b35-425f2c1f5054",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"366\" height=\"136\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">R1(config)# access-list 10 permit 10.1.0.0 0.0.255.255\nR1(config)# access-list 10 permit 13.1.1.0 0.0.0.255\nR1(config)# access-list 10 permit 23.1.1.0 0.0.0.255\nR1(config)# access-list 10 permit 34.1.1.0 0.0.0.255\nR1(config)# access-list 10 permit 45.1.1.0 0.0.0.255\nR1(config)# access-list 10 permit 56.1.1.0 0.0.0.255\nR1(config)# access-list 10 permit 57.1.1.0 0.0.0.255\n </text></svg>",
+                "x": 407,
+                "y": -142,
+                "z": 2
+            },
+            {
+                "drawing_id": "bc5d15fe-9721-41fe-80e1-81a3c75e79fa",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"445\" height=\"40\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">R1# ip nat inside source list 10 interface FastEthernet2/0 overload\n </text></svg>",
+                "x": 353,
+                "y": -175,
+                "z": 2
+            },
+            {
+                "drawing_id": "7127dc4d-48b9-4eb7-a94d-8f486b10346f",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"310\" height=\"56\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">R1(config)# ip route 0.0.0.0 0.0.0.0 120.1.1.2 \nrouter ospf 100\n# default-information originate metric-type 1</text></svg>",
+                "x": 448,
+                "y": -407,
+                "z": 2
+            }
+        ],
+        "links": [
+            {
+                "filters": {},
+                "link_id": "ba17a8b7-6bd8-45f9-a7a5-7a6aef32fcb2",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 3
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                            "text": "f0/0",
+                            "x": 73,
+                            "y": 22
+                        },
+                        "node_id": "13a81286-ea0a-4ab4-bda8-71c8dda6bfad",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                            "text": "f0/0",
+                            "x": -48,
+                            "y": 26
+                        },
+                        "node_id": "c73ac80e-9f34-4bc2-b5a4-1d28b5eed7c8",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "266a7a5d-6fc2-4c01-85ab-c0cd23c38094",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 3
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                            "text": "f0/1",
+                            "x": 84,
+                            "y": -1
+                        },
+                        "node_id": "c73ac80e-9f34-4bc2-b5a4-1d28b5eed7c8",
+                        "port_number": 1
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                            "text": "f0/0",
+                            "x": -53,
+                            "y": -5
+                        },
+                        "node_id": "dc0968f2-8272-4862-9073-6905dac1435e",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "c7cf8593-9ffe-40ce-afcb-e51b8f2d2ec6",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 3
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                            "text": "f0/1",
+                            "x": -55,
+                            "y": 19
+                        },
+                        "node_id": "dc0968f2-8272-4862-9073-6905dac1435e",
+                        "port_number": 1
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                            "text": "f0/0",
+                            "x": 70,
+                            "y": 7
+                        },
+                        "node_id": "db159cc2-9b64-4fe4-89ec-947215e87491",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "1eb1f986-4249-42e4-9ae2-cb0572f3aea0",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 3
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                            "text": "f0/0",
+                            "x": 55,
+                            "y": -11
+                        },
+                        "node_id": "8be3bf05-a4ff-4bae-8242-249b22872256",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 1,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                            "text": "f1/0",
+                            "x": -43,
+                            "y": 51
+                        },
+                        "node_id": "dc0968f2-8272-4862-9073-6905dac1435e",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "7034c900-1d79-4d16-ab61-d5c1b46d4b4f",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 3
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 1,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                            "text": "f1/1",
+                            "x": -12,
+                            "y": 79
+                        },
+                        "node_id": "dc0968f2-8272-4862-9073-6905dac1435e",
+                        "port_number": 1
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                            "text": "f0/0",
+                            "x": 36,
+                            "y": -25
+                        },
+                        "node_id": "594e7207-ce14-47b0-bdae-3d8506246fc6",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "54789b52-acc0-45cd-9d82-d3aa11cd1657",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 3
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                            "text": "f0/0",
+                            "x": 20,
+                            "y": -38
+                        },
+                        "node_id": "06e0d502-bcae-43a4-b64d-f60c65c2d3ea",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                            "text": "f0/1",
+                            "x": 40,
+                            "y": 61
+                        },
+                        "node_id": "db159cc2-9b64-4fe4-89ec-947215e87491",
+                        "port_number": 1
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "a44962ef-8f28-4feb-94fc-7ef736a7f648",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 3
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                            "text": "f0/0",
+                            "x": -18,
+                            "y": -20
+                        },
+                        "node_id": "76c12cf5-7566-4667-928d-736a33478ff5",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                            "text": "f0/1",
+                            "x": 57,
+                            "y": 54
+                        },
+                        "node_id": "8be3bf05-a4ff-4bae-8242-249b22872256",
+                        "port_number": 1
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "29b841b2-5e22-4e27-a461-4b0e338b9dfa",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 3
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                            "text": "f0/1",
+                            "x": 41,
+                            "y": -17
+                        },
+                        "node_id": "76c12cf5-7566-4667-928d-736a33478ff5",
+                        "port_number": 1
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                            "text": "f0/1",
+                            "x": 24,
+                            "y": 61
+                        },
+                        "node_id": "594e7207-ce14-47b0-bdae-3d8506246fc6",
+                        "port_number": 1
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "445d1e89-7b2d-4388-9a87-84c176c0e392",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 3
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                            "text": "f0/0",
+                            "x": 72,
+                            "y": 15
+                        },
+                        "node_id": "04e9002b-bbc6-47ff-8891-9cc5d778dff3",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                            "text": "f0/1",
+                            "x": -6,
+                            "y": 28
+                        },
+                        "node_id": "06e0d502-bcae-43a4-b64d-f60c65c2d3ea",
+                        "port_number": 1
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "1b31c1c7-9789-42bd-a259-7d6dd8d4cca8",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 3
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                            "text": "f0/0",
+                            "x": 33,
+                            "y": -13
+                        },
+                        "node_id": "df8b4023-5250-4252-8122-059a3634898e",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                            "text": "f0/1",
+                            "x": 42,
+                            "y": 60
+                        },
+                        "node_id": "04e9002b-bbc6-47ff-8891-9cc5d778dff3",
+                        "port_number": 1
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "a66b8e76-a5b1-49b2-b3e9-116bea8b9b42",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 3
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 1,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                            "text": "f1/0",
+                            "x": 42,
+                            "y": 60
+                        },
+                        "node_id": "76c12cf5-7566-4667-928d-736a33478ff5",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                            "text": "f0/0",
+                            "x": -30,
+                            "y": -28
+                        },
+                        "node_id": "58d8d1e6-7898-459a-8f8f-c66896597bc1",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "8a39932a-320a-4a57-8dfc-0aa828a25b19",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 3
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                            "text": "f0/0",
+                            "x": -2,
+                            "y": 4
+                        },
+                        "node_id": "073944a4-1663-48ea-9790-815acfc87cd2",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                            "text": "f0/1",
+                            "x": 68,
+                            "y": 39
+                        },
+                        "node_id": "58d8d1e6-7898-459a-8f8f-c66896597bc1",
+                        "port_number": 1
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "119bcc16-011b-4e11-8dd5-53f85e28ffed",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 3
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                            "text": "f0/0",
+                            "x": -4,
+                            "y": 66
+                        },
+                        "node_id": "96175023-79a9-45b3-bad7-4edaab2c6192",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 2,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                            "text": "f2/0",
+                            "x": 70,
+                            "y": 7
+                        },
+                        "node_id": "dc0968f2-8272-4862-9073-6905dac1435e",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            }
+        ],
+        "nodes": [
+            {
+                "compute_id": "local",
+                "console": 5001,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 45,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                    "text": "R2",
+                    "x": 18,
+                    "y": -25
+                },
+                "locked": true,
+                "name": "R2",
+                "node_id": "c73ac80e-9f34-4bc2-b5a4-1d28b5eed7c8",
+                "node_type": "dynamips",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "auto_delete_disks": true,
+                    "aux": null,
+                    "clock_divisor": 4,
+                    "disk0": 0,
+                    "disk1": 0,
+                    "dynamips_id": 2,
+                    "exec_area": 64,
+                    "idlemax": 500,
+                    "idlepc": "0x62cc930c",
+                    "idlesleep": 30,
+                    "image": "c7200-advipservicesk9-mz.152-4.S5.image",
+                    "image_md5sum": "cbbbea66a253f1dac0fcf81274dc778d",
+                    "mac_addr": "ca02.08a0.0000",
+                    "midplane": "vxr",
+                    "mmap": true,
+                    "npe": "npe-400",
+                    "nvram": 512,
+                    "platform": "c7200",
+                    "power_supplies": [
+                        1,
+                        1
+                    ],
+                    "ram": 512,
+                    "sensors": [
+                        22,
+                        22,
+                        22,
+                        22
+                    ],
+                    "slot0": "C7200-IO-2FE",
+                    "slot1": "PA-2FE-TX",
+                    "slot2": "PA-2FE-TX",
+                    "slot3": null,
+                    "slot4": null,
+                    "slot5": null,
+                    "slot6": null,
+                    "sparsemem": true,
+                    "system_id": "FTX0945W0MY",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/router.svg",
+                "template_id": "14a52edf-51e5-455a-a946-362b7d850af5",
+                "width": 66,
+                "x": -412,
+                "y": -347,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5000,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 45,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                    "text": "R1",
+                    "x": 19,
+                    "y": -25
+                },
+                "locked": true,
+                "name": "R1",
+                "node_id": "dc0968f2-8272-4862-9073-6905dac1435e",
+                "node_type": "dynamips",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "auto_delete_disks": true,
+                    "aux": null,
+                    "clock_divisor": 4,
+                    "disk0": 0,
+                    "disk1": 0,
+                    "dynamips_id": 1,
+                    "exec_area": 64,
+                    "idlemax": 500,
+                    "idlepc": "0x62cc930c",
+                    "idlesleep": 30,
+                    "image": "c7200-advipservicesk9-mz.152-4.S5.image",
+                    "image_md5sum": "cbbbea66a253f1dac0fcf81274dc778d",
+                    "mac_addr": "ca01.4748.0000",
+                    "midplane": "vxr",
+                    "mmap": true,
+                    "npe": "npe-400",
+                    "nvram": 512,
+                    "platform": "c7200",
+                    "power_supplies": [
+                        1,
+                        1
+                    ],
+                    "ram": 512,
+                    "sensors": [
+                        22,
+                        22,
+                        22,
+                        22
+                    ],
+                    "slot0": "C7200-IO-2FE",
+                    "slot1": "PA-2FE-TX",
+                    "slot2": "PA-2FE-TX",
+                    "slot3": null,
+                    "slot4": null,
+                    "slot5": null,
+                    "slot6": null,
+                    "sparsemem": true,
+                    "system_id": "FTX0945W0MY",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/router.svg",
+                "template_id": "14a52edf-51e5-455a-a946-362b7d850af5",
+                "width": 66,
+                "x": 307,
+                "y": -398,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5002,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 45,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                    "text": "R3",
+                    "x": -15,
+                    "y": -28
+                },
+                "locked": true,
+                "name": "R3",
+                "node_id": "db159cc2-9b64-4fe4-89ec-947215e87491",
+                "node_type": "dynamips",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "auto_delete_disks": true,
+                    "aux": null,
+                    "clock_divisor": 4,
+                    "disk0": 0,
+                    "disk1": 0,
+                    "dynamips_id": 3,
+                    "exec_area": 64,
+                    "idlemax": 500,
+                    "idlepc": "0x62cc930c",
+                    "idlesleep": 30,
+                    "image": "c7200-advipservicesk9-mz.152-4.S5.image",
+                    "image_md5sum": "cbbbea66a253f1dac0fcf81274dc778d",
+                    "mac_addr": "ca03.439c.0000",
+                    "midplane": "vxr",
+                    "mmap": true,
+                    "npe": "npe-400",
+                    "nvram": 512,
+                    "platform": "c7200",
+                    "power_supplies": [
+                        1,
+                        1
+                    ],
+                    "ram": 512,
+                    "sensors": [
+                        22,
+                        22,
+                        22,
+                        22
+                    ],
+                    "slot0": "C7200-IO-2FE",
+                    "slot1": "PA-2FE-TX",
+                    "slot2": "PA-2FE-TX",
+                    "slot3": null,
+                    "slot4": null,
+                    "slot5": null,
+                    "slot6": null,
+                    "sparsemem": true,
+                    "system_id": "FTX0945W0MY",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/router.svg",
+                "template_id": "14a52edf-51e5-455a-a946-362b7d850af5",
+                "width": 66,
+                "x": -436,
+                "y": -157,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5003,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 45,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                    "text": "R4",
+                    "x": 19,
+                    "y": -25
+                },
+                "locked": true,
+                "name": "R4",
+                "node_id": "8be3bf05-a4ff-4bae-8242-249b22872256",
+                "node_type": "dynamips",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "auto_delete_disks": true,
+                    "aux": null,
+                    "clock_divisor": 4,
+                    "disk0": 0,
+                    "disk1": 0,
+                    "dynamips_id": 4,
+                    "exec_area": 64,
+                    "idlemax": 500,
+                    "idlepc": "0x62cc930c",
+                    "idlesleep": 30,
+                    "image": "c7200-advipservicesk9-mz.152-4.S5.image",
+                    "image_md5sum": "cbbbea66a253f1dac0fcf81274dc778d",
+                    "mac_addr": "ca04.4fb4.0000",
+                    "midplane": "vxr",
+                    "mmap": true,
+                    "npe": "npe-400",
+                    "nvram": 512,
+                    "platform": "c7200",
+                    "power_supplies": [
+                        1,
+                        1
+                    ],
+                    "ram": 512,
+                    "sensors": [
+                        22,
+                        22,
+                        22,
+                        22
+                    ],
+                    "slot0": "C7200-IO-2FE",
+                    "slot1": "PA-2FE-TX",
+                    "slot2": "PA-2FE-TX",
+                    "slot3": null,
+                    "slot4": null,
+                    "slot5": null,
+                    "slot6": null,
+                    "sparsemem": true,
+                    "system_id": "FTX0945W0MY",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/router.svg",
+                "template_id": "14a52edf-51e5-455a-a946-362b7d850af5",
+                "width": 66,
+                "x": -172,
+                "y": 26,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5004,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 45,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                    "text": "R5",
+                    "x": 70,
+                    "y": 8
+                },
+                "locked": true,
+                "name": "R5",
+                "node_id": "594e7207-ce14-47b0-bdae-3d8506246fc6",
+                "node_type": "dynamips",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "auto_delete_disks": true,
+                    "aux": null,
+                    "clock_divisor": 4,
+                    "disk0": 0,
+                    "disk1": 0,
+                    "dynamips_id": 5,
+                    "exec_area": 64,
+                    "idlemax": 500,
+                    "idlepc": "0x62cc930c",
+                    "idlesleep": 30,
+                    "image": "c7200-advipservicesk9-mz.152-4.S5.image",
+                    "image_md5sum": "cbbbea66a253f1dac0fcf81274dc778d",
+                    "mac_addr": "ca05.0c74.0000",
+                    "midplane": "vxr",
+                    "mmap": true,
+                    "npe": "npe-400",
+                    "nvram": 512,
+                    "platform": "c7200",
+                    "power_supplies": [
+                        1,
+                        1
+                    ],
+                    "ram": 512,
+                    "sensors": [
+                        22,
+                        22,
+                        22,
+                        22
+                    ],
+                    "slot0": "C7200-IO-2FE",
+                    "slot1": "PA-2FE-TX",
+                    "slot2": "PA-2FE-TX",
+                    "slot3": null,
+                    "slot4": null,
+                    "slot5": null,
+                    "slot6": null,
+                    "sparsemem": true,
+                    "system_id": "FTX0945W0MY",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/router.svg",
+                "template_id": "14a52edf-51e5-455a-a946-362b7d850af5",
+                "width": 66,
+                "x": 174,
+                "y": 33,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5005,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 45,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                    "text": "R6",
+                    "x": 19,
+                    "y": -25
+                },
+                "locked": true,
+                "name": "R6",
+                "node_id": "13a81286-ea0a-4ab4-bda8-71c8dda6bfad",
+                "node_type": "dynamips",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "auto_delete_disks": true,
+                    "aux": null,
+                    "clock_divisor": 4,
+                    "disk0": 0,
+                    "disk1": 0,
+                    "dynamips_id": 6,
+                    "exec_area": 64,
+                    "idlemax": 500,
+                    "idlepc": "0x62cc930c",
+                    "idlesleep": 30,
+                    "image": "c7200-advipservicesk9-mz.152-4.S5.image",
+                    "image_md5sum": "cbbbea66a253f1dac0fcf81274dc778d",
+                    "mac_addr": "ca06.5294.0000",
+                    "midplane": "vxr",
+                    "mmap": true,
+                    "npe": "npe-400",
+                    "nvram": 512,
+                    "platform": "c7200",
+                    "power_supplies": [
+                        1,
+                        1
+                    ],
+                    "ram": 512,
+                    "sensors": [
+                        22,
+                        22,
+                        22,
+                        22
+                    ],
+                    "slot0": "C7200-IO-2FE",
+                    "slot1": "PA-2FE-TX",
+                    "slot2": "PA-2FE-TX",
+                    "slot3": null,
+                    "slot4": null,
+                    "slot5": null,
+                    "slot6": null,
+                    "sparsemem": true,
+                    "system_id": "FTX0945W0MY",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/router.svg",
+                "template_id": "14a52edf-51e5-455a-a946-362b7d850af5",
+                "width": 66,
+                "x": -844,
+                "y": -349,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5006,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 45,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                    "text": "R7",
+                    "x": 52,
+                    "y": 56
+                },
+                "locked": true,
+                "name": "R7",
+                "node_id": "06e0d502-bcae-43a4-b64d-f60c65c2d3ea",
+                "node_type": "dynamips",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "auto_delete_disks": true,
+                    "aux": null,
+                    "clock_divisor": 4,
+                    "disk0": 0,
+                    "disk1": 0,
+                    "dynamips_id": 7,
+                    "exec_area": 64,
+                    "idlemax": 500,
+                    "idlepc": "0x62cc930c",
+                    "idlesleep": 30,
+                    "image": "c7200-advipservicesk9-mz.152-4.S5.image",
+                    "image_md5sum": "cbbbea66a253f1dac0fcf81274dc778d",
+                    "mac_addr": "ca07.2e44.0000",
+                    "midplane": "vxr",
+                    "mmap": true,
+                    "npe": "npe-400",
+                    "nvram": 512,
+                    "platform": "c7200",
+                    "power_supplies": [
+                        1,
+                        1
+                    ],
+                    "ram": 512,
+                    "sensors": [
+                        22,
+                        22,
+                        22,
+                        22
+                    ],
+                    "slot0": "C7200-IO-2FE",
+                    "slot1": "PA-2FE-TX",
+                    "slot2": "PA-2FE-TX",
+                    "slot3": null,
+                    "slot4": null,
+                    "slot5": null,
+                    "slot6": null,
+                    "sparsemem": true,
+                    "system_id": "FTX0945W0MY",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/router.svg",
+                "template_id": "14a52edf-51e5-455a-a946-362b7d850af5",
+                "width": 66,
+                "x": -479,
+                "y": 134,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5007,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 45,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                    "text": "R8",
+                    "x": -6,
+                    "y": 32
+                },
+                "locked": true,
+                "name": "R8",
+                "node_id": "76c12cf5-7566-4667-928d-736a33478ff5",
+                "node_type": "dynamips",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "auto_delete_disks": true,
+                    "aux": null,
+                    "clock_divisor": 4,
+                    "disk0": 0,
+                    "disk1": 0,
+                    "dynamips_id": 8,
+                    "exec_area": 64,
+                    "idlemax": 500,
+                    "idlepc": "0x62cc930c",
+                    "idlesleep": 30,
+                    "image": "c7200-advipservicesk9-mz.152-4.S5.image",
+                    "image_md5sum": "cbbbea66a253f1dac0fcf81274dc778d",
+                    "mac_addr": "ca08.4580.0000",
+                    "midplane": "vxr",
+                    "mmap": true,
+                    "npe": "npe-400",
+                    "nvram": 512,
+                    "platform": "c7200",
+                    "power_supplies": [
+                        1,
+                        1
+                    ],
+                    "ram": 512,
+                    "sensors": [
+                        22,
+                        22,
+                        22,
+                        22
+                    ],
+                    "slot0": "C7200-IO-2FE",
+                    "slot1": "PA-2FE-TX",
+                    "slot2": "PA-2FE-TX",
+                    "slot3": null,
+                    "slot4": null,
+                    "slot5": null,
+                    "slot6": null,
+                    "sparsemem": true,
+                    "system_id": "FTX0945W0MY",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/router.svg",
+                "template_id": "14a52edf-51e5-455a-a946-362b7d850af5",
+                "width": 66,
+                "x": 24,
+                "y": 258,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5008,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 45,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                    "text": "R9",
+                    "x": 19,
+                    "y": -25
+                },
+                "locked": true,
+                "name": "R9",
+                "node_id": "04e9002b-bbc6-47ff-8891-9cc5d778dff3",
+                "node_type": "dynamips",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "auto_delete_disks": true,
+                    "aux": null,
+                    "clock_divisor": 4,
+                    "disk0": 0,
+                    "disk1": 0,
+                    "dynamips_id": 9,
+                    "exec_area": 64,
+                    "idlemax": 500,
+                    "idlepc": "0x62cc930c",
+                    "idlesleep": 30,
+                    "image": "c7200-advipservicesk9-mz.152-4.S5.image",
+                    "image_md5sum": "cbbbea66a253f1dac0fcf81274dc778d",
+                    "mac_addr": "ca09.4ad8.0000",
+                    "midplane": "vxr",
+                    "mmap": true,
+                    "npe": "npe-400",
+                    "nvram": 512,
+                    "platform": "c7200",
+                    "power_supplies": [
+                        1,
+                        1
+                    ],
+                    "ram": 512,
+                    "sensors": [
+                        22,
+                        22,
+                        22,
+                        22
+                    ],
+                    "slot0": "C7200-IO-2FE",
+                    "slot1": "PA-2FE-TX",
+                    "slot2": "PA-2FE-TX",
+                    "slot3": null,
+                    "slot4": null,
+                    "slot5": null,
+                    "slot6": null,
+                    "sparsemem": true,
+                    "system_id": "FTX0945W0MY",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/router.svg",
+                "template_id": "14a52edf-51e5-455a-a946-362b7d850af5",
+                "width": 66,
+                "x": -766,
+                "y": 139,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5009,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 45,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                    "text": "R10",
+                    "x": 6,
+                    "y": 55
+                },
+                "locked": true,
+                "name": "R10",
+                "node_id": "df8b4023-5250-4252-8122-059a3634898e",
+                "node_type": "dynamips",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "auto_delete_disks": true,
+                    "aux": null,
+                    "clock_divisor": 4,
+                    "disk0": 0,
+                    "disk1": 0,
+                    "dynamips_id": 10,
+                    "exec_area": 64,
+                    "idlemax": 500,
+                    "idlepc": "0x62cc930c",
+                    "idlesleep": 30,
+                    "image": "c7200-advipservicesk9-mz.152-4.S5.image",
+                    "image_md5sum": "cbbbea66a253f1dac0fcf81274dc778d",
+                    "mac_addr": "ca0a.2ca4.0000",
+                    "midplane": "vxr",
+                    "mmap": true,
+                    "npe": "npe-400",
+                    "nvram": 512,
+                    "platform": "c7200",
+                    "power_supplies": [
+                        1,
+                        1
+                    ],
+                    "ram": 512,
+                    "sensors": [
+                        22,
+                        22,
+                        22,
+                        22
+                    ],
+                    "slot0": "C7200-IO-2FE",
+                    "slot1": "PA-2FE-TX",
+                    "slot2": "PA-2FE-TX",
+                    "slot3": null,
+                    "slot4": null,
+                    "slot5": null,
+                    "slot6": null,
+                    "sparsemem": true,
+                    "system_id": "FTX0945W0MY",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/router.svg",
+                "template_id": "14a52edf-51e5-455a-a946-362b7d850af5",
+                "width": 66,
+                "x": -761,
+                "y": 457,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5010,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 45,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                    "text": "R11",
+                    "x": -24,
+                    "y": 50
+                },
+                "locked": true,
+                "name": "R11",
+                "node_id": "58d8d1e6-7898-459a-8f8f-c66896597bc1",
+                "node_type": "dynamips",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "auto_delete_disks": true,
+                    "aux": null,
+                    "clock_divisor": 4,
+                    "disk0": 0,
+                    "disk1": 0,
+                    "dynamips_id": 11,
+                    "exec_area": 64,
+                    "idlemax": 500,
+                    "idlepc": "0x62cc930c",
+                    "idlesleep": 30,
+                    "image": "c7200-advipservicesk9-mz.152-4.S5.image",
+                    "image_md5sum": "cbbbea66a253f1dac0fcf81274dc778d",
+                    "mac_addr": "ca0b.4aec.0000",
+                    "midplane": "vxr",
+                    "mmap": true,
+                    "npe": "npe-400",
+                    "nvram": 512,
+                    "platform": "c7200",
+                    "power_supplies": [
+                        1,
+                        1
+                    ],
+                    "ram": 512,
+                    "sensors": [
+                        22,
+                        22,
+                        22,
+                        22
+                    ],
+                    "slot0": "C7200-IO-2FE",
+                    "slot1": "PA-2FE-TX",
+                    "slot2": "PA-2FE-TX",
+                    "slot3": null,
+                    "slot4": null,
+                    "slot5": null,
+                    "slot6": null,
+                    "sparsemem": true,
+                    "system_id": "FTX0945W0MY",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/router.svg",
+                "template_id": "14a52edf-51e5-455a-a946-362b7d850af5",
+                "width": 66,
+                "x": 252,
+                "y": 424,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5011,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 45,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                    "text": "R12",
+                    "x": 14,
+                    "y": -25
+                },
+                "locked": true,
+                "name": "R12",
+                "node_id": "073944a4-1663-48ea-9790-815acfc87cd2",
+                "node_type": "dynamips",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "auto_delete_disks": true,
+                    "aux": null,
+                    "clock_divisor": 4,
+                    "disk0": 0,
+                    "disk1": 0,
+                    "dynamips_id": 12,
+                    "exec_area": 64,
+                    "idlemax": 500,
+                    "idlepc": "0x62cc930c",
+                    "idlesleep": 30,
+                    "image": "c7200-advipservicesk9-mz.152-4.S5.image",
+                    "image_md5sum": "cbbbea66a253f1dac0fcf81274dc778d",
+                    "mac_addr": "ca0c.4048.0000",
+                    "midplane": "vxr",
+                    "mmap": true,
+                    "npe": "npe-400",
+                    "nvram": 512,
+                    "platform": "c7200",
+                    "power_supplies": [
+                        1,
+                        1
+                    ],
+                    "ram": 512,
+                    "sensors": [
+                        22,
+                        22,
+                        22,
+                        22
+                    ],
+                    "slot0": "C7200-IO-2FE",
+                    "slot1": "PA-2FE-TX",
+                    "slot2": "PA-2FE-TX",
+                    "slot3": null,
+                    "slot4": null,
+                    "slot5": null,
+                    "slot6": null,
+                    "sparsemem": true,
+                    "system_id": "FTX0945W0MY",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/router.svg",
+                "template_id": "14a52edf-51e5-455a-a946-362b7d850af5",
+                "width": 66,
+                "x": 705,
+                "y": 423,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5012,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 71,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ff0000;fill-opacity: 1.0;",
+                    "text": "ISP",
+                    "x": 63,
+                    "y": -25
+                },
+                "locked": true,
+                "name": "ISP",
+                "node_id": "96175023-79a9-45b3-bad7-4edaab2c6192",
+                "node_type": "dynamips",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "auto_delete_disks": true,
+                    "aux": null,
+                    "clock_divisor": 4,
+                    "disk0": 0,
+                    "disk1": 0,
+                    "dynamips_id": 13,
+                    "exec_area": 64,
+                    "idlemax": 500,
+                    "idlepc": "0x62cc930c",
+                    "idlesleep": 30,
+                    "image": "c7200-advipservicesk9-mz.152-4.S5.image",
+                    "image_md5sum": "cbbbea66a253f1dac0fcf81274dc778d",
+                    "mac_addr": "ca0d.15e4.0000",
+                    "midplane": "vxr",
+                    "mmap": true,
+                    "npe": "npe-400",
+                    "nvram": 512,
+                    "platform": "c7200",
+                    "power_supplies": [
+                        1,
+                        1
+                    ],
+                    "ram": 512,
+                    "sensors": [
+                        22,
+                        22,
+                        22,
+                        22
+                    ],
+                    "slot0": "C7200-IO-2FE",
+                    "slot1": "PA-2FE-TX",
+                    "slot2": "PA-2FE-TX",
+                    "slot3": null,
+                    "slot4": null,
+                    "slot5": null,
+                    "slot6": null,
+                    "sparsemem": true,
+                    "system_id": "FTX0945W0MY",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/classic/cloud.svg",
+                "template_id": "14a52edf-51e5-455a-a946-362b7d850af5",
+                "width": 159,
+                "x": 621,
+                "y": -548,
+                "z": 1
+            }
+        ]
+    },
+    "type": "topology",
+    "variables": null,
+    "version": "2.2.61",
+    "zoom": 54
+}
